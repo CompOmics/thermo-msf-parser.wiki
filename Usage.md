@@ -33,4 +33,6 @@ Update the version number (X.Y.Z) to latest released version.
 
 Note that the [repository](http://genesis.ugent.be/maven2/com/compomics/thermo_msf_parser/) can be manually accessed to download the *src* or *javadocs*.
 
+Also note that the thermo-msf-parser does not yet build in Maven 3. We are working on fixing this but in the meantime please use Maven 2 to build the thermo-msf-parser.
+
 [Go to top of page](#usage)
