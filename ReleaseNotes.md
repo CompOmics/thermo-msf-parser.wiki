@@ -1,3 +1,5 @@
+# Release notes
+
 **Starting from thermo-msf-parser version 1.0, all subsequent versions of the library are listed here.**
 
 ### 2.0.5 (6 August 2013)
